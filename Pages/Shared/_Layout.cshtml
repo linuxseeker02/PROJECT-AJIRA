@@ -3,43 +3,54 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - Team_Ajira</title>
-    <script type="importmap"></script>
+    <title>@ViewData["Title"] - Team Ajira</title>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/Team_Ajira.styles.css" asp-append-version="true" />
 </head>
-<body>
+@{
+    var currentPage = ViewContext.RouteData.Values["page"]?.ToString() ?? string.Empty;
+}
+<body class="site-body d-flex flex-column min-vh-100" data-current-page="@currentPage">
     <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
             <div class="container">
-                <a class="navbar-brand" asp-area="" asp-page="/Index">Team_Ajira</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                <a class="navbar-brand fw-semibold" asp-area="" asp-page="/Index">Team Ajira</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar"
                         aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                    <ul class="navbar-nav flex-grow-1">
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Index">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Privacy">Privacy</a>
-                        </li>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto gap-lg-2">
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-page="/Index" data-nav-link>Home</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-page="/About" data-nav-link>About</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-page="/Workflow" data-nav-link>Workflow</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-page="/Report" data-nav-link>Report</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-page="/Team" data-nav-link>Team</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-area="" asp-page="/Contact" data-nav-link>Contact</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
-    <div class="container">
-        <main role="main" class="pb-3">
+    <main role="main" class="flex-grow-1">
+        <div class="container py-5">
             @RenderBody()
-        </main>
-    </div>
+        </div>
+    </main>
 
-    <footer class="border-top footer text-muted">
-        <div class="container">
-            &copy; 2026 - Team_Ajira - <a asp-area="" asp-page="/Privacy">Privacy</a>
+    <footer class="site-footer mt-auto">
+        <div class="container py-4 text-center text-md-start">
+            <div class="row align-items-center gy-3">
+                <div class="col-md-8">
+                    <p class="mb-1 fw-semibold">Team Ajira</p>
+                    <p class="mb-1">AZ-900 Project</p>
+                    <p class="mb-0">Implementing Continuous Deployment in Azure App Service</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <p class="mb-0">© 2026 All Rights Reserved</p>
+                </div>
+            </div>
         </div>
     </footer>
 

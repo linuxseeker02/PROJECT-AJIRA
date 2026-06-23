@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Team-Ajira")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6b816371f1598d5f5ce1cb2ba429ea8f918e2459")]
 [assembly: System.Reflection.AssemblyProductAttribute("Team-Ajira")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Team-Ajira")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

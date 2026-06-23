@@ -1,10 +1,73 @@
 ﻿@page
 @model IndexModel
 @{
-    ViewData["Title"] = "Home page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<section class="hero-section reveal">
+    <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+            <span class="eyebrow">AZ-900 Project Submission</span>
+            <h1 class="display-3 fw-bold mt-3">Team Ajira</h1>
+            <p class="hero-subtitle">
+                Implementing Continuous Deployment (CI/CD) in Azure App Service using GitHub, GitHub Actions and Visual Studio Code
+            </p>
+            <p class="lead text-secondary mt-4">
+                This project demonstrates how modern software teams automate application deployment using Azure App Service, GitHub repositories and GitHub Actions pipelines.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+                <a class="btn btn-primary btn-lg px-4" asp-page="/Report">View Project Report</a>
+                <a class="btn btn-outline-primary btn-lg px-4" asp-page="/Workflow">Explore CI/CD Workflow</a>
+            </div>
+        </div>
+        <div class="col-lg-5">
+            <div class="hero-panel shadow-soft">
+                <div class="hero-panel-header">
+                    <span class="status-dot"></span>
+                    Live project overview
+                </div>
+                <h2 class="h4 fw-semibold mt-3">Continuous delivery for cloud deployment</h2>
+                <p class="text-secondary mb-0">
+                    Build once, validate through GitHub Actions, and release confidently to Azure App Service with version-controlled source code.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mt-5 reveal" id="project-highlights">
+    <div class="section-heading">
+        <span class="section-kicker">Project Highlights</span>
+        <h2 class="h3 fw-bold mb-0">Key capabilities demonstrated in this submission</h2>
+    </div>
+    <div class="row g-4 mt-1">
+        <div class="col-md-6 col-xl-3">
+            <div class="stat-card shadow-soft h-100">
+                <div class="stat-icon">☁</div>
+                <h3 class="h5 fw-semibold">Azure App Service</h3>
+                <p class="text-secondary mb-0">Managed cloud hosting for reliable web application deployment.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+            <div class="stat-card shadow-soft h-100">
+                <div class="stat-icon">⚙</div>
+                <h3 class="h5 fw-semibold">GitHub Actions</h3>
+                <p class="text-secondary mb-0">Automated build and deployment pipelines for every code change.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+            <div class="stat-card shadow-soft h-100">
+                <div class="stat-icon">↻</div>
+                <h3 class="h5 fw-semibold">Continuous Deployment</h3>
+                <p class="text-secondary mb-0">Fast and repeatable releases with minimal manual intervention.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+            <div class="stat-card shadow-soft h-100">
+                <div class="stat-icon">⌘</div>
+                <h3 class="h5 fw-semibold">Version Control</h3>
+                <p class="text-secondary mb-0">Git-based collaboration, history tracking, and safe rollbacks.</p>
+            </div>
+        </div>
+    </div>
+</section>

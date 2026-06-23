@@ -21,9 +21,7 @@ C:\Team-Ajira\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
 C:\Team-Ajira\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
 C:\Team-Ajira\obj\Debug\net10.0\scopedcss\bundle\Team-Ajira.styles.css
 C:\Team-Ajira\obj\Debug\net10.0\scopedcss\projectbundle\Team-Ajira.bundle.scp.css
-C:\Team-Ajira\obj\Debug\net10.0\compressed\juuz2jn6yn-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Team-Ajira\obj\Debug\net10.0\compressed\m4tlpojuks-{0}-61n19gt1b8-61n19gt1b8.gz
-C:\Team-Ajira\obj\Debug\net10.0\compressed\6ffbqtzovv-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Team-Ajira\obj\Debug\net10.0\compressed\nurfekrgfk-{0}-bqjiyaj88i-bqjiyaj88i.gz
 C:\Team-Ajira\obj\Debug\net10.0\compressed\7gi4lagjtn-{0}-c2jlpeoesf-c2jlpeoesf.gz
 C:\Team-Ajira\obj\Debug\net10.0\compressed\mehuhfq7qm-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -83,8 +81,6 @@ C:\Team-Ajira\obj\Debug\net10.0\compressed\sqh37r9ty7-{0}-2z0ns9nrw6-2z0ns9nrw6.
 C:\Team-Ajira\obj\Debug\net10.0\compressed\ssq73cqt3b-{0}-muycvpuwrr-muycvpuwrr.gz
 C:\Team-Ajira\obj\Debug\net10.0\compressed\lzeb2z0qdx-{0}-87fc7y1x7t-87fc7y1x7t.gz
 C:\Team-Ajira\obj\Debug\net10.0\compressed\8q42nl16xv-{0}-mlv21k5csn-mlv21k5csn.gz
-C:\Team-Ajira\obj\Debug\net10.0\compressed\cb6qsjozc1-{0}-a0ms5qy0s8-a0ms5qy0s8.gz
-C:\Team-Ajira\obj\Debug\net10.0\compressed\4twmzt0vta-{0}-a0ms5qy0s8-a0ms5qy0s8.gz
 C:\Team-Ajira\obj\Debug\net10.0\staticwebassets.build.json
 C:\Team-Ajira\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Team-Ajira\obj\Debug\net10.0\staticwebassets.development.json
@@ -95,3 +91,8 @@ C:\Team-Ajira\obj\Debug\net10.0\refint\Team-Ajira.dll
 C:\Team-Ajira\obj\Debug\net10.0\Team-Ajira.pdb
 C:\Team-Ajira\obj\Debug\net10.0\Team-Ajira.genruntimeconfig.cache
 C:\Team-Ajira\obj\Debug\net10.0\ref\Team-Ajira.dll
+C:\Team-Ajira\obj\Debug\net10.0\Team-Ajira.sourcelink.json
+C:\Team-Ajira\obj\Debug\net10.0\compressed\juuz2jn6yn-{0}-81oj0ky6qx-81oj0ky6qx.gz
+C:\Team-Ajira\obj\Debug\net10.0\compressed\6ffbqtzovv-{0}-kqfmyj3qrp-kqfmyj3qrp.gz
+C:\Team-Ajira\obj\Debug\net10.0\compressed\cb6qsjozc1-{0}-bn4ht3xso1-bn4ht3xso1.gz
+C:\Team-Ajira\obj\Debug\net10.0\compressed\4twmzt0vta-{0}-bn4ht3xso1-bn4ht3xso1.gz
